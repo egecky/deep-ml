@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:42:45.988Z",
+  "generated_at": "2026-12-16T04:02:35.964Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -221,6 +221,19 @@
       "last_pushed_at": "2026-12-16T03:42:45.085Z",
       "language": "python",
       "lines": 5
+    },
+    "problem:136": {
+      "kind": "problem",
+      "id": "136",
+      "title": "Calculate KL Divergence Between Two Multivariate Gaussian Distributions",
+      "difficulty": "medium",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/136",
+      "path": "problems/0136-calculate-kl-divergence-between-two-multivariate-gaussian-distributions",
+      "first_solved_at": "2026-12-16T04:02:35.035Z",
+      "last_pushed_at": "2026-12-16T04:02:35.035Z",
+      "language": "python",
+      "lines": 27
     }
   }
 }
