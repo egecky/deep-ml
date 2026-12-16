@@ -6,12 +6,6 @@ def matrix_dot_vector(a: list[list[int|float]], b: list[int|float]) -> list[int|
     # a is (M, N)
     # b is (N,)
 
-    if len(list(zip(*a))) != len(b): return -1
+    if not a or len(a[0]) != len(b): return -1
 
-    result = []
-
-    for row in a:
-        prod = sum([i*j for i, j in zip(row, b)])
-        result.append(prod)
-
-    return result
+    return [sum(i*j for i, j in zip(row, b)) for row in a]
