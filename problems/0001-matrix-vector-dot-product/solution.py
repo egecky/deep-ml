@@ -1,14 +1,17 @@
 def matrix_dot_vector(a: list[list[int|float]], b: list[int|float]) -> list[int|float]:
-	if len(a[0]) != len(b):
-		return -1
+    # Return a list where each element is the dot product of a row of 'a' with 'b'.
+    # If the number of columns in 'a' does not match the length of 'b', return -1.
+    
 
-	result = []
+    # a is (M, N)
+    # b is (N,)
 
-	for row in a:
-		sum = 0 
-		for i in range(len(row)):
-			sum += row[i] * b[i]
-		
-		result.append(sum)
+    if len(list(zip(*a))) != len(b): return -1
 
-	return result
+    result = []
+
+    for row in a:
+        prod = sum([i*j for i, j in zip(row, b)])
+        result.append(prod)
+
+    return result
