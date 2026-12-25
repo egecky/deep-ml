@@ -24,8 +24,9 @@ def self_attention(Q, K, V):
     m = np.max(scores, axis=-1, keepdims=True)
     safe_m = np.where(np.isfinite(m), m, np.zeros_like(m))
 
-    shifted = scores - m
+    shifted = scores - safe_m
+    e = np.exp(shifted)
 
-    weights = np.exp(shifted) / np.sum(np.exp(shifted), axis=-1, keepdims=True)
+    weights = e / np.sum(e, axis=-1, keepdims=True)
 
     return weights @ V
