@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T20:12:25.839Z",
+  "generated_at": "2026-12-27T20:17:44.090Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -455,6 +455,19 @@
       "last_pushed_at": "2026-12-27T20:12:25.209Z",
       "language": "python",
       "lines": 52
+    },
+    "problem:684": {
+      "kind": "problem",
+      "id": "684",
+      "title": "Adaptive Layer Normalization for Conditional Generation",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/684",
+      "path": "problems/0684-adaptive-layer-normalization-for-conditional-generation",
+      "first_solved_at": "2026-12-27T20:17:43.492Z",
+      "last_pushed_at": "2026-12-27T20:17:43.492Z",
+      "language": "python",
+      "lines": 30
     }
   }
 }
